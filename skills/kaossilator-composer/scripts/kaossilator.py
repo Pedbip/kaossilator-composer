@@ -9,6 +9,7 @@ import mido
 import numpy as np
 import soundfile as sf
 from calibrate import level_gains, profiles
+from followers import VOICES
 from panel import (
     ASSETS,
     PROGRAMS,
@@ -19,8 +20,10 @@ from panel import (
     notes,
     program,
 )
+from partners import paths, players
 from tone_match import settings, source_url
 from voices import render
+from voicings import chords
 
 
 def xy(event, dur):
@@ -244,7 +247,16 @@ def export(score, out, sr, mp3, stems, mode):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     group = ap.add_mutually_exclusive_group(required=True)
-    for flag in ["demo", "programs", "scales", "banks", "calibration"]:
+    for flag in [
+        "demo",
+        "programs",
+        "scales",
+        "banks",
+        "calibration",
+        "players",
+        "chords",
+        "gates",
+    ]:
         group.add_argument("--" + flag, action="store_true")
     group.add_argument("--score", type=Path)
     group.add_argument("--audition")
@@ -258,7 +270,49 @@ def main():
     ap.add_argument("--rate", type=int, choices=[44100, 48000], default=44100)
     ap.add_argument("--mp3", action="store_true")
     ap.add_argument("--stems", action="store_true")
+    ap.add_argument(
+        "--skill",
+        action="append",
+        default=[],
+        metavar="NAME=PATH",
+        help="Trusted companion checkout or skill directory",
+    )
+    ap.add_argument(
+        "--with-synth",
+        choices=VOICES,
+        help="Double the KO-1 part with Stylophone Composer",
+    )
+    ap.add_argument(
+        "--stylophone-dir",
+        type=Path,
+        help="Trusted Stylophone checkout or skill directory",
+    )
+    ap.add_argument(
+        "--stylophone-score",
+        type=Path,
+        help="Add a complete Stylophone JSON to a KO-1 score",
+    )
+    ap.add_argument(
+        "--export-stylophone",
+        action="store_true",
+        help="Write OUT.stylophone.json from KO-1 gestures without companion installation",
+    )
     a = ap.parse_args()
+    if a.stylophone_dir:
+        a.skill.append(f"stylophone={a.stylophone_dir}")
+    overrides = paths(a.skill)
+    if a.players:
+        players(overrides)
+        return
+    if a.chords:
+        chords(a.key, a.mode or "model")
+        return
+    if a.gates:
+        from panel import GATES
+
+        for i, g in enumerate(GATES):
+            print(i, g["length"], "beats", g["steps"])
+        return
     if a.calibration:
         for p, row in enumerate(PROGRAMS):
             status = f"13 bands / {source_url(p, settings()[str(p)]['start'])}"
@@ -326,7 +380,42 @@ def main():
     if mode not in ("model", "synth"):
         ap.error("Use mode model or synth")
     score["mode"] = mode
-    export(score, a.out, a.rate, a.mp3, a.stems, mode)
+    if a.with_synth:
+        if "synth" in score:
+            ap.error("Use either --with-synth or an embedded synth")
+        score["synth"] = a.with_synth
+    if a.export_stylophone:
+        from followers import synth_score, touches
+        from partners import save
+
+        if a.stylophone_score or score.get("ensemble") or not score.get("tracks"):
+            ap.error("Export a standalone KO-1 part without guest scores")
+        score.setdefault("bpm", 120)
+        config = score.get("synth", "cross")
+        result = synth_score(touches(score, gestures, mode), config, score["bpm"])
+        target = Path(str(a.out) + ".stylophone.json")
+        if target.exists():
+            ap.error("Use a fresh output prefix")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        save(target, result)
+        print(target)
+        return
+    if a.stylophone_score:
+        guest = json.loads(a.stylophone_score.read_text(encoding="utf-8-sig"))
+        score.setdefault("ensemble", []).append(
+            {"instrument": "stylophone", "score": guest}
+        )
+    if "ensemble" in score or "synth" in score:
+        from ensemble import render_session
+
+        try:
+            render_session(
+                score, a.out, a.rate, a.mp3, a.stems, mode, overrides, export, gestures
+            )
+        except (TypeError, ValueError, OSError) as exc:
+            ap.error(str(exc))
+    else:
+        export(score, a.out, a.rate, a.mp3, a.stems, mode)
 
 
 if __name__ == "__main__":

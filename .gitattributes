@@ -2,6 +2,6 @@
 *.mp3 binary
 *.mid binary
 *.wav binary
-*.html -diff
+*.html -diff linguist-generated=true
 *.flac binary
 *.raw binary

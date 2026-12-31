@@ -1,16 +1,16 @@
-# Kaossilator Composer 1.4.0
+# Kaossilator Composer 1.5.0
 
-[English](README.md) | [Codex e Claude Code](README.md#get-started-with-an-ai-agent) | [ZIP da skill](https://github.com/Pedbip/kaossilator-composer/releases/download/v1.4.0/kaossilator-composer-v1.4.0.zip)
+[English](README.md) | [Paper Satellites](https://raw.githubusercontent.com/Pedbip/kaossilator-composer/v1.5.0/previews/paper-satellites.mp3) | [Ensemble](README.md#play-all-nine-libraries-together) | [Chords](README.md#ten-chord-programs) | [Codex e Claude Code](README.md#get-started-with-an-ai-agent) | [ZIP da skill](https://github.com/Pedbip/kaossilator-composer/releases/download/v1.5.0/kaossilator-composer-v1.5.0.zip)
 
 [Ouvir Maré de Neon](https://raw.githubusercontent.com/Pedbip/kaossilator-composer/main/previews/mare-de-neon.mp3) | [Partitura](skills/kaossilator-composer/assets/mare-de-neon.json) | [MIDI](previews/mare-de-neon.mid)
 
-[Comparar os agudos dos 100 timbres em HTML e Python](https://github.com/Pedbip/kaossilator-composer/releases/download/v1.4.0/Agudos.html) · [Ouvir seis exemplos antes e depois](previews/agudos.mp3)
+[Comparar os agudos dos 100 timbres em HTML e Python](https://github.com/Pedbip/kaossilator-composer/releases/download/v1.5.0/Agudos.html) · [Ouvir seis exemplos antes e depois](previews/agudos.mp3)
 
 [Histórico da calibração 1.3](https://github.com/Pedbip/kaossilator-composer/raw/refs/heads/main/Comparar.html) · [Ouvir dez dos novos ajustes em 40 segundos](previews/ko1-31-antes-depois.mp3) · [Ver os tempos das demonstrações](skills/kaossilator-composer/references/listening.csv)
 
-Toque no [pad XY offline](https://github.com/Pedbip/kaossilator-composer/releases/download/v1.4.0/Kaossilator.html), grave camadas e exporte o gesto como JSON. O motor Python gera WAV estéreo de 24 bits, MP3, MIDI, CSV e pistas WAV separadas. Emulação independente do Korg Kaossilator amarelo de primeira geração, KO-1.
+Toque no [pad XY offline](https://github.com/Pedbip/kaossilator-composer/releases/download/v1.5.0/Kaossilator.html), grave camadas e exporte o gesto como JSON. O motor Python gera WAV estéreo de 24 bits, MP3, MIDI, CSV e pistas WAV separadas. Emulação independente do Korg Kaossilator amarelo de primeira geração, KO-1.
 
-[Ouvir Prisma](previews/prisma.mp3) · [Editar a partitura](skills/kaossilator-composer/assets/prisma.json) · [Comparar a calibração](previews/antes-depois.mp3) · [Ler as medições](skills/kaossilator-composer/references/calibration.md)
+[Ouvir Prisma](previews/prisma.mp3) · [Editar a partitura](skills/kaossilator-composer/assets/prisma.json) · [Comparar a calibração](previews/antes-depois.mp3) · [Ler as medições](docs/calibration.pt-BR.md)
 
 ## Toque sem instalar
 
@@ -22,7 +22,7 @@ Os kits com sons diferentes à esquerda e à direita alternam no centro do pad. 
 
 [Ouvir os acordes antes e depois](previews/acordes.mp3) · [Ajustes dos 71 programas](skills/kaossilator-composer/references/levels.csv)
 
-A comparação de 12 segundos alterna o som antigo e o ajustado a cada três segundos. Primeiro vem c.51 Sine Chord, seguido de c.57 E.Piano Chord aos seis segundos. O banco local opcional inclui E01 de [electrafa](https://op1.fun/users/electrafa/patches/kaossilator1), com dados de origem e licença no [relatório](skills/kaossilator-composer/references/calibration.md).
+A comparação de 12 segundos alterna o som antigo e o ajustado a cada três segundos. Primeiro vem c.51 Sine Chord, seguido de c.57 E.Piano Chord aos seis segundos. O banco local opcional inclui E01 de [electrafa](https://op1.fun/users/electrafa/patches/kaossilator1), com dados de origem e licença no [relatório](docs/calibration.pt-BR.md).
 
 ## Renderização
 
@@ -39,7 +39,7 @@ python compose.py --banks
 python compose.py --calibration
 ~~~
 
-O arquivo kaossilator.json no exemplo é o download do painel. Use um prefixo novo em --out para preservar versões. O [guia de partitura](skills/kaossilator-composer/references/score.pt-BR.md) mostra como programar cada gesto. O modo model usa os perfis incluídos. Use --mode synth para desligar o ajuste, ou --bank A02 para trocar o oscilador por uma amostra quando o banco local estiver instalado. O ZIP portátil funciona com os perfis sem depender de gravações externas.
+O arquivo kaossilator.json no exemplo é o download do painel. Use um prefixo novo em --out para preservar versões. O [guia de partitura](docs/score.pt-BR.md) mostra como programar cada gesto. O modo model usa os perfis incluídos. Use --mode synth para desligar o ajuste, ou --bank A02 para trocar o oscilador por uma amostra quando o banco local estiver instalado. O ZIP portátil funciona com os perfis sem depender de gravações externas.
 
 ## Audição
 

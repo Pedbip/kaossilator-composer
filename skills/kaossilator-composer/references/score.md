@@ -1,6 +1,6 @@
 # XY scores
 
-[Português](score.pt-BR.md) · [Program controls](panel.md) · [Prisma](../assets/prisma.json) · [Maré de Neon](../assets/mare-de-neon.json)
+[Program controls](panel.md) · [Prisma](../assets/prisma.json) · [Maré de Neon](../assets/mare-de-neon.json)
 
 A score contains tracks of single touches. A fixed touch uses `x` and `y`. A moving touch uses a list of points in `xy`. This example plays four passes of a four-beat loop.
 
@@ -16,6 +16,8 @@ A score contains tracks of single touches. A fixed touch uses `x` and `y`. A mov
   ]
 }
 ```
+
+For multiple instruments use the [ensemble score format](ensemble.md). The [chord table](chords.md) shows every built-in voicing. The [gate list](gates.md) gives exact opening and closing times.
 
 ## Timing and touch
 

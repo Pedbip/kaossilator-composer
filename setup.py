@@ -79,6 +79,10 @@ def main():
     if args.test:
         base = ROOT / "output" / "test"
         subprocess.run(
+            [str(PYTHON), "-B", str(SOURCE / "scripts" / "verify_ensemble.py")],
+            check=True,
+        )
+        subprocess.run(
             [str(PYTHON), "-B", str(SOURCE / "scripts" / "verify.py"), str(base)],
             check=True,
         )

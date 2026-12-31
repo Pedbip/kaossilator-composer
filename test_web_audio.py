@@ -14,6 +14,13 @@ def check_bank(browser, filename, output):
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.goto(Path(filename).resolve().as_uri(), timeout=60000)
     assert page.evaluate("document.body.scrollWidth") == 390
+    if filename == "Kaossilator.html":
+        labels = page.evaluate(
+            """() => [51,55,57,59].map(p=>[.49,.5].map(y=>touchLabel({p,k:60,scale:'ION'},0,y)))"""
+        )
+        assert labels[0][0].startswith("Cm7") and labels[1][1].startswith("C5 ")
+        for low, high in labels[2:]:
+            assert low.startswith("Cm7") and high.startswith("Cmaj7")
     clips = []
     for p in range(100):
         channels = page.evaluate(

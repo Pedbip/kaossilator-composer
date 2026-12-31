@@ -7,7 +7,7 @@
     {
       "name": "kaossilator-composer",
       "source": "./",
-      "description": "Compose Kaossilator scores, model XY gestures and render WAV, MP3 and MIDI with local Python."
+      "description": "Compose KO-1 performances and synchronized arrangements with eight companion skills and Stylophone synths."
     }
   ],
   "metadata": {

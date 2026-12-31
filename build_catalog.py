@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT / "skills/kaossilator-composer/scripts"))
 from panel import PANEL, register_shift
 from tone_match import settings, source_url
 from voices import render
+from voicings import intervals
 
 SR = 44100
 GRID = (80, 81, 82, 83, 84, 86, 88, 89, 90, 92, 93, 94, 95, 96, 97, 99)
@@ -97,6 +98,8 @@ if __name__ == "__main__":
     if "--reuse" not in sys.argv or not cache.exists():
         cache.write_text(json.dumps(make(), separators=(",", ":")))
     for p, info in enumerate(PANEL["programs"]):
+        if 50 <= p < 60:
+            info["voicing"] = [intervals(p, 0), intervals(p, 1)]
         info["video"] = settings()[str(p)]["start"]
         info["url"] = source_url(p, info["video"])
     demo = base64.b64encode((ROOT / "previews/prisma.mp3").read_bytes()).decode()

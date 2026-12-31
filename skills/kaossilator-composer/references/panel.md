@@ -107,37 +107,37 @@ Use the code in the first column as the track or event program. X moves horizont
 
 ## Scales
 
-| Code | Browser label (Portuguese) | Semitones from root |
+| Code | Scale | Semitones from root |
 |---|---|---|
-| OFF | Livre | Continuous |
-| CHR | Cromática | 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
-| ION | Jônio | 0, 2, 4, 5, 7, 9, 11 |
-| DOR | Dórico | 0, 2, 3, 5, 7, 9, 10 |
-| PHR | Frígio | 0, 1, 3, 5, 7, 8, 10 |
-| LYD | Lídio | 0, 2, 4, 6, 7, 9, 11 |
-| MXL | Mixolídio | 0, 2, 4, 5, 7, 9, 10 |
-| AEO | Eólio | 0, 2, 3, 5, 7, 8, 10 |
-| LOC | Lócrio | 0, 1, 3, 5, 6, 8, 10 |
-| MAB | Blues maior | 0, 3, 4, 7, 9, 10 |
-| MIB | Blues menor | 0, 3, 5, 6, 7, 10 |
-| DIM | Diminuta | 0, 2, 3, 5, 6, 8, 9, 11 |
-| CDM | Diminuta combinada | 0, 1, 3, 4, 6, 7, 9, 10 |
-| MAP | Pentatônica maior | 0, 2, 4, 7, 9 |
-| MIP | Pentatônica menor | 0, 3, 5, 7, 10 |
-| RG1 | Raga Bhairav | 0, 1, 4, 5, 7, 8, 11 |
-| RG2 | Raga Gamanasrama | 0, 1, 4, 6, 7, 9, 11 |
-| RG3 | Raga Todi | 0, 1, 3, 6, 7, 8, 11 |
-| SPN | Espanhola | 0, 1, 3, 4, 5, 7, 8, 10 |
-| GYP | Cigana | 0, 2, 3, 6, 7, 8, 11 |
-| ARB | Árabe | 0, 2, 4, 5, 6, 8, 10 |
-| EGY | Egípcia | 0, 2, 5, 7, 10 |
-| HWI | Havaiana | 0, 2, 3, 7, 9 |
-| PLG | Pelog de Bali | 0, 1, 3, 7, 8 |
+| OFF | Continuous | Continuous |
+| CHR | Chromatic | 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
+| ION | Ionian | 0, 2, 4, 5, 7, 9, 11 |
+| DOR | Dorian | 0, 2, 3, 5, 7, 9, 10 |
+| PHR | Phrygian | 0, 1, 3, 5, 7, 8, 10 |
+| LYD | Lydian | 0, 2, 4, 6, 7, 9, 11 |
+| MXL | Mixolydian | 0, 2, 4, 5, 7, 9, 10 |
+| AEO | Aeolian | 0, 2, 3, 5, 7, 8, 10 |
+| LOC | Locrian | 0, 1, 3, 5, 6, 8, 10 |
+| MAB | Major blues | 0, 3, 4, 7, 9, 10 |
+| MIB | Minor blues | 0, 3, 5, 6, 7, 10 |
+| DIM | Diminished | 0, 2, 3, 5, 6, 8, 9, 11 |
+| CDM | Combination diminished | 0, 1, 3, 4, 6, 7, 9, 10 |
+| MAP | Major pentatonic | 0, 2, 4, 7, 9 |
+| MIP | Minor pentatonic | 0, 3, 5, 7, 10 |
+| RG1 | Bhairav | 0, 1, 4, 5, 7, 8, 11 |
+| RG2 | Gamanasrama | 0, 1, 4, 6, 7, 9, 11 |
+| RG3 | Todi | 0, 1, 3, 6, 7, 8, 11 |
+| SPN | Spanish | 0, 1, 3, 4, 5, 7, 8, 10 |
+| GYP | Gypsy | 0, 2, 3, 6, 7, 8, 11 |
+| ARB | Arabian | 0, 2, 4, 5, 6, 8, 10 |
+| EGY | Egyptian | 0, 2, 5, 7, 10 |
+| HWI | Hawaiian | 0, 2, 3, 7, 9 |
+| PLG | Balinese Pelog | 0, 1, 3, 7, 8 |
 | JPN | Miyakobushi | 0, 1, 5, 7, 8 |
 | RKY | Ryukyu | 0, 4, 5, 7, 11 |
-| WHL | Tons inteiros | 0, 2, 4, 6, 8, 10 |
-| MI3 | Terças menores | 0, 3, 6, 9 |
-| 3RD | Terças maiores | 0, 4, 8 |
-| 4TH | Quartas | 0, 5, 10 |
-| 5TH | Quintas | 0, 7 |
-| OCT | Oitavas | 0 |
+| WHL | Whole tone | 0, 2, 4, 6, 8, 10 |
+| MI3 | Minor thirds | 0, 3, 6, 9 |
+| 3RD | Major thirds | 0, 4, 8 |
+| 4TH | Fourths | 0, 5, 10 |
+| 5TH | Fifths | 0, 7 |
+| OCT | Octaves | 0 |

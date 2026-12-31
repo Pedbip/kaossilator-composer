@@ -16,7 +16,7 @@ small,label,.tag,.axis,.digits{font:700 11px/1.5 'Consolas',monospace;letter-spa
 #pad:before,#pad:after{content:"";position:absolute;inset:50% 0 auto;height:1px;background:#ffffff35}#pad:after{inset:0 auto 0 50%;width:1px;height:100%}
 #tip{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;color:white;width:85%;padding:17px;background:#232828ed;border-radius:13px;z-index:3;font-size:14px;max-width:250px}#tip b{display:block;color:var(--yl);font-size:19px;letter-spacing:-.4px;margin-bottom:4px}
 #dot{display:none;position:absolute;transform:translate(-50%,-50%);width:39px;height:39px;background:#ffda4180;border:2px solid #ffdc4c;box-shadow:0 0 36px #ffca36;border-radius:50%;z-index:4}
-#pitch{position:absolute;top:12px;right:12px;color:var(--aqua);font:700 22px Consolas,monospace}#labels{position:absolute;bottom:10px;left:0;width:100%;display:flex;color:#d4d9cf;font:11px Consolas,monospace;justify-content:space-between;padding:0 5px}
+#pitch{position:absolute;top:12px;right:12px;color:var(--aqua);font:700 clamp(15px,3.9vw,22px) Consolas,monospace;max-width:calc(100% - 24px);text-align:right;pointer-events:none}#labels{position:absolute;bottom:10px;left:0;width:100%;display:flex;color:#d4d9cf;font:11px Consolas,monospace;justify-content:space-between;padding:0 5px}
 .axis{letter-spacing:.2px;font-size:11px;flex-wrap:wrap;margin-top:8px}.transport{margin-top:20px;padding-top:15px;border-top:1px solid #201b1438}#meter{display:flex;gap:4px;margin:8px 0 14px}#meter i{height:6px;border-radius:2px;background:#b4811c66;flex:1}#meter i.on{background:#202020}
 .actions{display:flex;flex-wrap:wrap;gap:8px}.actions button{flex:1;background:#ffdf77;box-shadow:0 2px 0 #0003;font-size:14px}.actions #rec,.actions #play{color:white;background:#202325;flex:1.45}.actions #rec.on{background:#b42525}.actions #play.on{color:var(--aqua)}#rec span{color:#ff5b55}.actions #save{background:#303331;flex:1.4}footer{color:#b8babc;font-size:12px;padding-top:9px;align-items:flex-start}details{font-size:13px;color:#dadbd5;max-width:700px;line-height:1.6}summary{cursor:pointer}#status{font-size:13px;letter-spacing:0}#error{color:#ffa7a7}
 @media(max-width:740px){main{padding:12px 10px}.deck{padding:14px;margin-top:12px;border-radius:17px}.instrument{grid-template-columns:1fr;gap:12px}.controls{gap:8px}.screen{padding:6px 10px}.screen .digits{font-size:10px}#code{font-size:32px}#tone{font-size:16px}button,select,input{height:36px;padding:0 7px;font-size:14px}.nav{min-width:34px}.row{gap:6px}#pad{aspect-ratio:1.35}#gateMap{height:9px;margin-top:4px}.actions button{min-width:26%;font-size:13px}.transport{margin-top:10px;padding-top:8px}#meter{margin:5px 0 9px}header{gap:4px}h1{letter-spacing:-.9px;font-size:20px}#demo{font-size:12px}footer{flex-wrap:wrap}label,small{font-size:10px;letter-spacing:.4px}.axis{font-size:10px}.options{gap:6px}}
@@ -40,7 +40,7 @@ small,label,.tag,.axis,.digits{font:700 11px/1.5 'Consolas',monospace;letter-spa
 <div class="actions"><button id="rec"><span>●</span> Gravar</button><button id="play">▶ Tocar</button><button id="fix">Fixar</button><button id="undo">Cancelar</button><button id="clear">Limpar</button><button id="save">↓ JSON</button></div></div>
 </section>
 <div id="error"></div>
-<footer><details><summary>Como gravar e exportar</summary><p>Escolha o programa. Toque no pad para ouvir. Gravar inicia um ciclo e capta os gestos até você parar de gravar ou chegar ao fim da volta. Grave de novo para sobrepor camadas. Fixar memoriza a versão atual. Cancelar volta à versão fixada. Limpar zera o loop. Salve o JSON e renderize com o Composer para obter WAV, MP3 e MIDI.</p><p>O pad usa amostras geradas em várias oitavas. As transições acompanham o dedo e mantêm a duração do ataque mais próxima da síntese. Fones controla a escuta do pad, do loop e da demonstração. Gravações de gestos e arquivos exportados mantêm o nível independente desse controle. No visor, o link com o tempo abre a demonstração do KO-1 usada no ajuste de cada programa. L.00 usa a demonstração de RegisCartoons e os demais usam a de Felix Hamburg. Ritmos usam áudio pré-renderizado a 120 BPM. Em P.91 e P.98, X muda a nota do baixo sem acelerar a bateria. O motor Python calcula as curvas e os efeitos completos. O rótulo de cada eixo indica a função modelada.</p></details><span>Emulação independente · 100 programas</span></footer>
+<footer><details><summary>Recording and export</summary><p>Choose a program and drag across the pad. Chord programs show the root, quality and nominal notes. For c.57 and c.59 use the lower half for minor seventh and the upper half for major seventh.</p><p>Gravar records one cycle. Repeat it to layer another take. Tocar plays the loop. Fixar sets a checkpoint, Cancelar returns to it and Limpar clears the loop. Save JSON before closing. Render the score in Python for WAV, MP3, MIDI, partner instruments and synth followers.</p><p>Fones controls monitoring. The browser uses synthesized octave zones. Patterns play from a 120 BPM bank. In P.91 and P.98, X changes the bass independently of the drums. The time link opens a reference by RegisCartoons for L.00 or Felix Hamburg for the other programs.</p></details><span>Emulação independente · 100 programas</span></footer>
 </main>
 <script>
 const panel=__PANEL__,bank=__BANK__, $=id=>document.getElementById(id), P=panel.programs, N='C C# D D# E F F# G G# A A# B'.split(' '), names=['Lead','Acústico','Baixo','Acorde','Efeito','Bateria','Ritmo'];
@@ -164,7 +164,7 @@ function moveVoice(v,x,y,t){
    let weight;
    if(v.src.length===3){
      // Exact center layer avoids cancellation between soft and bright variants.
-     const pos=Math.max(0,Math.min(2,1+(y-.5)/.38));
+     const pos=p===59?(y>=.5?2:0):Math.max(0,Math.min(2,1+(y-.5)/.38));
      weight=Math.max(0,1-Math.abs(pos-i));
    }else weight=(i%2?z:1-z)*(v.src.length===4?(i>=2?u:1-u):1);
    const lev=.46*zone.gain*Math.sqrt(weight)*(P[p].scale||v.src.length===4?1:.4+.8*y);
@@ -179,7 +179,13 @@ function release(v,t){
  for(let s of v.all)if(v.src.includes(s)||t<=now()+.01)s.stop(t+.05);
 }
 function pos(e){let r=$('pad').getBoundingClientRect(),clamp=a=>Math.max(0,Math.min(1,a));return [clamp((e.clientX-r.left)/r.width),clamp(1-(e.clientY-r.top)/r.height)]}
-function show(c,x,y){$('tip').hidden=true;Object.assign($('dot').style,{display:'block',left:x*100+'%',top:(1-y)*100+'%'});$('pitch').textContent=P[c.p].scale?noteName(Math.round(pitch(c,x))-registerShift(c.p)):Math.round(100*x)+' / '+Math.round(100*y)}
+function touchLabel(c,x,y){
+ const root=Math.round(pitch(c,x))-registerShift(c.p),voicing=P[c.p].voicing;
+ if(!voicing)return noteName(root);
+ const quality=c.p===51?'m7':c.p===55?'5':(c.p===57||c.p===59)?(y<.5?'m7':'maj7'):'';
+ return N[root%12]+quality+' · '+voicing[+(y>=.5)].map(i=>noteName(root+i)).join(' ');
+}
+function show(c,x,y){$('tip').hidden=true;Object.assign($('dot').style,{display:'block',left:x*100+'%',top:(1-y)*100+'%'});$('pitch').textContent=P[c.p].scale?touchLabel(c,x,y):Math.round(100*x)+' / '+Math.round(100*y)}
 function hide(){$('dot').style.display='none';$('pitch').textContent=''}
 $('pad').onpointerdown=async e=>{
  if(pending||live)return;
