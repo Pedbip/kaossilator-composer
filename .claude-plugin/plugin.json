@@ -1,0 +1,10 @@
+{
+  "name": "kaossilator-composer",
+  "version": "1.4.0",
+  "description": "Compose original music with 100 KO-1 program models, XY gestures and a local Python engine for WAV, MP3 and MIDI.",
+  "author": {
+    "name": "Pedbip"
+  },
+  "homepage": "https://github.com/Pedbip/kaossilator-composer",
+  "repository": "https://github.com/Pedbip/kaossilator-composer"
+}

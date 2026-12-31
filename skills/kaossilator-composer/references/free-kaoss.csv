@@ -1,0 +1,20 @@
+file,Hz,channels,encoding,seconds,nearest_same_family_among_100,distance_dB
+Chord/chord-04.wav,44100,2,PCM_24,3.136,c.59,14.466
+Chord/chord-19.wav,44100,2,PCM_24,1.524,c.59,11.522
+Chord/chord-20.wav,44100,2,PCM_24,13.287,c.59,4.818
+Drum/bd08.wav,44100,2,PCM_24,0.811,d.86,13.797
+Drum/cp.wav,44100,2,PCM_24,0.338,d.80,4.401
+Drum/cp08.wav,44100,2,PCM_24,0.224,d.88,6.184
+Drum/percussion01.wav,44100,2,PCM_24,0.223,d.80,9.718
+Drum/snare03.wav,44100,2,PCM_24,0.319,d.80,7.024
+Drum/tom 606.wav,44100,2,PCM_24,1.07,d.86,14.37
+Drum/zap00.wav,44100,2,PCM_24,1.11,d.84,11.315
+bass/bass-01.wav,44100,2,PCM_16,5.579,b.31,10.925
+bass/bass-03.wav,44100,2,PCM_16,15.0,b.31,10.064
+bass/bass-33.wav,44100,2,PCM_16,6.398,b.47,6.011
+lead/lead_12.wav,44100,2,PCM_24,16.384,L.06,8.8
+lead/lead_25.wav,44100,2,PCM_24,12.812,L.17,4.258
+lead/lead_26.wav,44100,2,PCM_24,10.802,L.07,10.99
+loops 120/Skrullex.wav,44100,2,PCM_24,4.0,P.96,5.554
+loops 120/conga me.wav,44100,2,PCM_24,4.0,P.94,9.831
+loops 120/disco 90.wav,44100,2,PCM_24,4.0,P.94,6.058

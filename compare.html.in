@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KO-1 · Antes e depois</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f6f5ed;background:#16181a;font:16px/1.5 system-ui,sans-serif}
+main{width:min(760px,94%);margin:clamp(18px,5vh,58px) auto}h1{font-size:clamp(28px,5vw,44px);letter-spacing:-.05em;margin:5px 0 20px}header,nav,section,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header,small,output{font:600 13px/1.5 Consolas,monospace;letter-spacing:.06em}
+header{color:#ffce30}a{color:inherit;text-underline-offset:4px}nav{background:#ffce30;border-radius:18px;padding:13px;box-shadow:0 4px #af8015}
+button,select{font:inherit;font-weight:650;color:inherit;cursor:pointer;border:none;padding:13px;border-radius:10px;background:#313538}
+button:hover{filter:brightness(1.2)}nav button{padding:6px 15px;font-size:25px}select{min-width:0;flex:1;background:#ffeaa0;color:#181919}button:focus-visible,select:focus-visible{outline:3px solid #ed6921}
+article{margin:24px 0 16px;background:#212426;padding:clamp(12px,3vw,26px);border:1px solid #33383a;border-radius:18px}
+section button{flex:1;text-align:left;color:#ffc85a}section button+button{color:#92f9bd}section button.active{box-shadow:inset 0 0 0 2px currentColor}
+output{display:block;margin-top:4px}figure{margin:26px 0 12px}svg{display:block;width:100%}figcaption,p,footer{font-size:14px;color:#bebfbc}figcaption{text-align:center;margin-top:8px}footer{flex-wrap:wrap}footer a{color:#92f9bd}footer button{font-size:14px;padding:10px 14px}p{margin:16px 4px}#compare.active{color:#ffce30}
+@media(max-width:500px){nav{padding:8px;gap:6px}nav button{padding:5px 11px}select{font-size:14px;padding:11px 5px}section button{font-size:14px}output{font-size:12px}header{font-size:12px}}
+</style>
+<main>
+<header><span>KAOSSILATOR / KO-1</span><span id="num"></span></header>
+<h1>Antes e depois</h1>
+<nav><button id="prev" aria-label="Anterior">‹</button><select id="program" aria-label="Programa"></select><button id="next" aria-label="Próximo">›</button></nav>
+<article>
+<section><button id="a">▶ Antes<output id="v0"></output></button><button id="b">▶ Ajustado<output id="v1"></output></button></section>
+<figure><svg viewBox="0 0 640 230" role="img" aria-label="Energia relativa em treze bandas, de 30 Hz a 11,5 kHz. Antes em amarelo, ajustado em verde e demonstração em branco tracejado."></svg>
+<figcaption>O tracejado branco mostra a referência do KO-1.</figcaption></figure>
+<footer><button id="compare">▶ Ouvir os dois</button><a id="ref" target="_blank" rel="noopener noreferrer"></a></footer>
+</article>
+<p>Os dois sons vêm do Composer e usam o mesmo gesto. O desvio em dB compara o equilíbrio das 13 bandas em duas varreduras do pad. Quanto menor, mais próximo da referência nessa medida. A gravação, a nota e o gesto influenciam o resultado.</p>
+<p id="notice" role="status"></p>
+</main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id), sel=$('program'), player=new Audio();
+data.forEach(r=>sel.add(new Option(r.name)));
+let seq=[],both=false;
+function stop(){
+ player.pause();seq=[];both=false;player.onended=null;
+ for(let key of ['a','b','compare'])$(key).classList.remove('active');
+ $('compare').textContent='▶ Ouvir os dois';
+}
+function play(){
+ if(!seq.length){stop();return}
+ const idx=seq.shift();
+ $('a').classList.toggle('active',idx===0);$('b').classList.toggle('active',idx===1);
+ player.src='data:audio/mpeg;base64,'+data[sel.selectedIndex].mp3[idx];
+ player.onended=play;
+ player.play().catch(e=>{if(e.name!=='AbortError'){$('notice').textContent='Falha ao tocar o MP3.';stop()}});
+}
+function show(){
+ stop();
+ const i=sel.selectedIndex,r=data[i],v=r.start;
+ $('num').textContent=(i+1)+' / '+data.length;
+ $('ref').href=r.url;
+ $('ref').textContent='KO-1 no YouTube · '+Math.floor(v/60)+':'+String(v%60).padStart(2,'0')+' ↗';
+ r.errors.forEach((e,j)=>$('v'+j).textContent='Desvio '+e.toFixed(2).replace('.',',')+' dB');
+ const x=i=>52+46*i,y=d=>15-4.45*Math.max(-40,d);
+ let chart='';
+ for(let d=0;d>=-40;d-=10)chart+='<path stroke="#454b4b" d="M52 '+y(d)+'h552"/><text x="42" y="'+(y(d)+5)+'" text-anchor="end">'+d+'</text>';
+ ['42 Hz','126','316','794','2k','5k','10k'].forEach((f,k)=>chart+='<text x="'+x(k*2)+'" y="220" text-anchor="middle">'+f+'</text>');
+ r.series.forEach((a,j)=>chart+='<polyline points="'+a.map((d,k)=>x(k)+','+y(d)).join(' ')+'" fill="none" stroke="'+['#ffc85a','#92f9bd','#ffffff'][j]+'" stroke-width="'+(j===2?2:4)+'" stroke-linejoin="round" '+(j===2?'stroke-dasharray="6 5"':'')+'/>');
+ document.querySelector('svg').innerHTML='<g font-family="monospace" font-size="17" fill="#c3c6c4">'+chart+'</g>';
+}
+$('prev').onclick=()=>{sel.selectedIndex=(sel.selectedIndex+data.length-1)%data.length;show()};
+$('next').onclick=()=>{sel.selectedIndex=(sel.selectedIndex+1)%data.length;show()};
+$('a').onclick=()=>{stop();seq=[0];play()};$('b').onclick=()=>{stop();seq=[1];play()};
+$('compare').onclick=()=>{if(both){stop();return}stop();seq=[0,1];both=true;$('compare').classList.add('active');$('compare').textContent='■ Parar';play()};
+sel.onchange=show;show();
+</script></html>

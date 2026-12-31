@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaossilator Composer"
+  short_description: "Compose XY gestures and render stereo music and MIDI"
+  default_prompt: "Use $kaossilator-composer to write a 20-second original cue with a filtered bass, a rising lead and a bell response. Check timing and export WAV, MP3, MIDI and the editable score."

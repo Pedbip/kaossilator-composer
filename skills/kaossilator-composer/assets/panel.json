@@ -1,0 +1,2195 @@
+{
+ "programs": [
+  {
+   "id": "L.00",
+   "name": "Ambient Lead",
+   "x": "Note",
+   "y": "Ambient Depth, Vibrato",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.01",
+   "name": "LR 5th Lead",
+   "x": "Note",
+   "y": "Pan, Delay Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.02",
+   "name": "Unison Lead",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.03",
+   "name": "Tell Min",
+   "x": "Note",
+   "y": "Level",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.04",
+   "name": "Feedback Lead",
+   "x": "Note",
+   "y": "Feedback Mod",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.05",
+   "name": "Sync Lead",
+   "x": "Note",
+   "y": "OSC Sync Pitch",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.06",
+   "name": "Square Bell",
+   "x": "Note",
+   "y": "Decay Time",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.07",
+   "name": "Wide Saw Lead",
+   "x": "Note",
+   "y": "Delay&AutoPan Depth",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.08",
+   "name": "XMod Lead",
+   "x": "Note",
+   "y": "Mod Depth",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.09",
+   "name": "Square Lead",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.10",
+   "name": "Unison Sweep",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.11",
+   "name": "3Octave Lead",
+   "x": "Note",
+   "y": "Octave",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.12",
+   "name": "XY Scale",
+   "x": "Note",
+   "y": "Bass Note",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.13",
+   "name": "Wave Seq",
+   "x": "Note, Pan",
+   "y": "Sequence Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.14",
+   "name": "Digital Talk",
+   "x": "Note",
+   "y": "Formant",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.15",
+   "name": "LFO Lead",
+   "x": "Note",
+   "y": "LFO Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.16",
+   "name": "XMod Saw Lead",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.17",
+   "name": "Flap Lead",
+   "x": "Note",
+   "y": "LFO Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.18",
+   "name": "Tape Bell Lead",
+   "x": "Note",
+   "y": "Echo Time, Feedback",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "L.19",
+   "name": "Pitch Mod Lead",
+   "x": "Note",
+   "y": "Pitch Mod Depth",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.20",
+   "name": "Trumpet",
+   "x": "Note",
+   "y": "Breath Pressure",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.21",
+   "name": "Piano",
+   "x": "Note",
+   "y": "Velocity",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.22",
+   "name": "Digerido",
+   "x": "Note",
+   "y": "LFO Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.23",
+   "name": "Electric Sitar",
+   "x": "Note",
+   "y": "Sound Character",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.24",
+   "name": "Duo Strings",
+   "x": "Note",
+   "y": "2nd Strings Level",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.25",
+   "name": "VPM Bell",
+   "x": "Note",
+   "y": "Sound Character",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.26",
+   "name": "Jazz Guitar",
+   "x": "Note",
+   "y": "Velocity",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.27",
+   "name": "Tenor Sax",
+   "x": "Note",
+   "y": "Breath Pressure",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.28",
+   "name": "Harmonica",
+   "x": "Note",
+   "y": "2nd Reed Level",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "a.29",
+   "name": "Flute",
+   "x": "Note",
+   "y": "Breath Pressure",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.30",
+   "name": "Hoover",
+   "x": "Note",
+   "y": "Cutoff, Pitch EG",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.31",
+   "name": "Kick Bass",
+   "x": "Note",
+   "y": "Decay Time",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.32",
+   "name": "Reso Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.33",
+   "name": "Acid Bass",
+   "x": "Note",
+   "y": "Distortion",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.34",
+   "name": "Sync LFO Bass",
+   "x": "Note",
+   "y": "LFO Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.35",
+   "name": "Unison Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.36",
+   "name": "Boost Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.37",
+   "name": "XMod Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.38",
+   "name": "Fall Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.39",
+   "name": "VPM Bass",
+   "x": "Note",
+   "y": "Decay Time",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.40",
+   "name": "Modulation Bass",
+   "x": "Note",
+   "y": "Mod Depth",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.41",
+   "name": "Dark Bass",
+   "x": "Note",
+   "y": "Mod Depth",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.42",
+   "name": "Ring Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.43",
+   "name": "Square Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.44",
+   "name": "Dist Saw Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.45",
+   "name": "MG Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.46",
+   "name": "Bit Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.47",
+   "name": "Synth Bass",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.48",
+   "name": "Valve Bass",
+   "x": "Note",
+   "y": "Decay Time",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "b.49",
+   "name": "Organ Bass",
+   "x": "Note",
+   "y": "3rd Percussion",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.50",
+   "name": "Trance Chord",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.51",
+   "name": "Sine Chord",
+   "x": "Note",
+   "y": "Octave",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.52",
+   "name": "Organ Chord",
+   "x": "Note",
+   "y": "Drawbar Level",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.53",
+   "name": "Sweep Chord",
+   "x": "Note",
+   "y": "LFO Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.54",
+   "name": "Choir Chord",
+   "x": "Note",
+   "y": "Formant",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.55",
+   "name": "Power Chord",
+   "x": "Note",
+   "y": "Sound Character",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.56",
+   "name": "BPF Chord",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.57",
+   "name": "E.Piano Chord",
+   "x": "Note",
+   "y": "Chord (Maj7, min7)",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.58",
+   "name": "Rave Chord",
+   "x": "Note",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "c.59",
+   "name": "Chord Hit",
+   "x": "Note",
+   "y": "Chord (Maj7, min7)",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.60",
+   "name": "Kaoss Drone",
+   "x": "Cutoff",
+   "y": "Feedback",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "S.61",
+   "name": "Rise & Fall",
+   "x": "Note",
+   "y": "Rise, Fall",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.62",
+   "name": "Feedback Loop",
+   "x": "Feedback Filter",
+   "y": "Delay Time",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "S.63",
+   "name": "L->R",
+   "x": "Note",
+   "y": "LFO Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.64",
+   "name": "Noise Filter",
+   "x": "Cutoff",
+   "y": "Resonance",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "S.65",
+   "name": "8bit Game",
+   "x": "Note",
+   "y": "Pitch Mod Depth",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.66",
+   "name": "Metal",
+   "x": "Note, Cutoff",
+   "y": "LFO Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.67",
+   "name": "Siren",
+   "x": "LFO Speed, Cutoff",
+   "y": "Pitch Mod Depth",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "S.68",
+   "name": "Missile",
+   "x": "Missile, Hit",
+   "y": "Decay Time",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "S.69",
+   "name": "Random",
+   "x": "Note",
+   "y": "LFO Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.70",
+   "name": "Beam Saber",
+   "x": "Modulator Note",
+   "y": "Mod Depth",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.71",
+   "name": "Synth Looper",
+   "x": "Cutoff, Looper Speed",
+   "y": "Looper, Noise Level",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "S.72",
+   "name": "Ring Mod SFX",
+   "x": "Note",
+   "y": "LFO Depth",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.73",
+   "name": "Square LFO",
+   "x": "Note, LFO Speed",
+   "y": "Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.74",
+   "name": "Dot Eat",
+   "x": "Loop Pitch",
+   "y": "Dot Eat",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "S.75",
+   "name": "Voice Looper",
+   "x": "Note, Looper Speed, Pan",
+   "y": "Looper, Formant",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.76",
+   "name": "Sweep",
+   "x": "Note, Pan",
+   "y": "LFO Speed",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.77",
+   "name": "Jet",
+   "x": "Comb Freq",
+   "y": "Feedback",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "S.78",
+   "name": "Reflection SFX",
+   "x": "Note",
+   "y": "Decay Time",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "S.79",
+   "name": "Drop",
+   "x": "Cutoff",
+   "y": "Impulse Speed",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "d.80",
+   "name": "BD/SD1",
+   "x": "BD, SD",
+   "y": "Sound Character",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "d.81",
+   "name": "Zap/HH",
+   "x": "Zap, HH, Pan",
+   "y": "Decay Time",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "d.82",
+   "name": "Conga",
+   "x": "Conga Hi/Low",
+   "y": "Mute",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "d.83",
+   "name": "BD/SD2",
+   "x": "BD, SD",
+   "y": "SD Decay Time",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "d.84",
+   "name": "Breakdown",
+   "x": "Decay Time",
+   "y": "Ambient Depth",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "d.85",
+   "name": "XMod Perc",
+   "x": "Pitch",
+   "y": "Mod Depth, Mod Pitch",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "d.86",
+   "name": "BD/SD3",
+   "x": "BD, SD",
+   "y": "BD Pitch, SD Level",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "d.87",
+   "name": "Timpani",
+   "x": "Note",
+   "y": "Velocity",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "d.88",
+   "name": "Filter Snare",
+   "x": "Noise Cutoff",
+   "y": "SD Body Level",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "d.89",
+   "name": "BD/SD4",
+   "x": "BD, SD",
+   "y": "Reverse",
+   "scale": false,
+   "gate": true
+  },
+  {
+   "id": "P.90",
+   "name": "Grain Beat1",
+   "x": "Pattern",
+   "y": "Grain Depth",
+   "scale": false,
+   "gate": false
+  },
+  {
+   "id": "P.91",
+   "name": "Bass&Drum",
+   "x": "Bass Note",
+   "y": "Pattern, Flanger Depth",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "P.92",
+   "name": "HPF Drum",
+   "x": "Pattern",
+   "y": "Cutoff, Delay Depth",
+   "scale": false,
+   "gate": false
+  },
+  {
+   "id": "P.93",
+   "name": "Grain Beat2",
+   "x": "Pattern",
+   "y": "Grain Speed",
+   "scale": false,
+   "gate": false
+  },
+  {
+   "id": "P.94",
+   "name": "Beat Box",
+   "x": "Pattern",
+   "y": "Delay Depth",
+   "scale": false,
+   "gate": false
+  },
+  {
+   "id": "P.95",
+   "name": "Dirty Drum",
+   "x": "Pattern",
+   "y": "Decimator Depth",
+   "scale": false,
+   "gate": false
+  },
+  {
+   "id": "P.96",
+   "name": "Grain Beat3",
+   "x": "Pattern",
+   "y": "Grain Depth",
+   "scale": false,
+   "gate": false
+  },
+  {
+   "id": "P.97",
+   "name": "House",
+   "x": "Pattern",
+   "y": "Delay Depth",
+   "scale": false,
+   "gate": false
+  },
+  {
+   "id": "P.98",
+   "name": "Auto Techno",
+   "x": "Bass Note",
+   "y": "Pattern, Cutoff",
+   "scale": true,
+   "gate": true
+  },
+  {
+   "id": "P.99",
+   "name": "Electro",
+   "x": "Noise Cutoff",
+   "y": "Noise Decay, Delay Depth",
+   "scale": false,
+   "gate": false
+  }
+ ],
+ "scales": {
+  "OFF": {
+   "name": "Livre",
+   "notes": []
+  },
+  "CHR": {
+   "name": "Cromática",
+   "notes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  "ION": {
+   "name": "Jônio",
+   "notes": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  "DOR": {
+   "name": "Dórico",
+   "notes": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10
+   ]
+  },
+  "PHR": {
+   "name": "Frígio",
+   "notes": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    10
+   ]
+  },
+  "LYD": {
+   "name": "Lídio",
+   "notes": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    9,
+    11
+   ]
+  },
+  "MXL": {
+   "name": "Mixolídio",
+   "notes": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ]
+  },
+  "AEO": {
+   "name": "Eólio",
+   "notes": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ]
+  },
+  "LOC": {
+   "name": "Lócrio",
+   "notes": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8,
+    10
+   ]
+  },
+  "MAB": {
+   "name": "Blues maior",
+   "notes": [
+    0,
+    3,
+    4,
+    7,
+    9,
+    10
+   ]
+  },
+  "MIB": {
+   "name": "Blues menor",
+   "notes": [
+    0,
+    3,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "DIM": {
+   "name": "Diminuta",
+   "notes": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    11
+   ]
+  },
+  "CDM": {
+   "name": "Diminuta combinada",
+   "notes": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+   ]
+  },
+  "MAP": {
+   "name": "Pentatônica maior",
+   "notes": [
+    0,
+    2,
+    4,
+    7,
+    9
+   ]
+  },
+  "MIP": {
+   "name": "Pentatônica menor",
+   "notes": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ]
+  },
+  "RG1": {
+   "name": "Raga Bhairav",
+   "notes": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    11
+   ]
+  },
+  "RG2": {
+   "name": "Raga Gamanasrama",
+   "notes": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    9,
+    11
+   ]
+  },
+  "RG3": {
+   "name": "Raga Todi",
+   "notes": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8,
+    11
+   ]
+  },
+  "SPN": {
+   "name": "Espanhola",
+   "notes": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10
+   ]
+  },
+  "GYP": {
+   "name": "Cigana",
+   "notes": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    8,
+    11
+   ]
+  },
+  "ARB": {
+   "name": "Árabe",
+   "notes": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    8,
+    10
+   ]
+  },
+  "EGY": {
+   "name": "Egípcia",
+   "notes": [
+    0,
+    2,
+    5,
+    7,
+    10
+   ]
+  },
+  "HWI": {
+   "name": "Havaiana",
+   "notes": [
+    0,
+    2,
+    3,
+    7,
+    9
+   ]
+  },
+  "PLG": {
+   "name": "Pelog de Bali",
+   "notes": [
+    0,
+    1,
+    3,
+    7,
+    8
+   ]
+  },
+  "JPN": {
+   "name": "Miyakobushi",
+   "notes": [
+    0,
+    1,
+    5,
+    7,
+    8
+   ]
+  },
+  "RKY": {
+   "name": "Ryukyu",
+   "notes": [
+    0,
+    4,
+    5,
+    7,
+    11
+   ]
+  },
+  "WHL": {
+   "name": "Tons inteiros",
+   "notes": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "MI3": {
+   "name": "Terças menores",
+   "notes": [
+    0,
+    3,
+    6,
+    9
+   ]
+  },
+  "3RD": {
+   "name": "Terças maiores",
+   "notes": [
+    0,
+    4,
+    8
+   ]
+  },
+  "4TH": {
+   "name": "Quartas",
+   "notes": [
+    0,
+    5,
+    10
+   ]
+  },
+  "5TH": {
+   "name": "Quintas",
+   "notes": [
+    0,
+    7
+   ]
+  },
+  "OCT": {
+   "name": "Oitavas",
+   "notes": [
+    0
+   ]
+  }
+ },
+ "gates": [
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.25,
+     0.4375
+    ],
+    [
+     0.5,
+     0.6875
+    ],
+    [
+     0.75,
+     0.9375
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.375
+    ],
+    [
+     0.5,
+     0.875
+    ]
+   ]
+  },
+  {
+   "length": 0.75,
+   "steps": [
+    [
+     0.0,
+     0.625
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.8125
+    ]
+   ]
+  },
+  {
+   "length": 1.5,
+   "steps": [
+    [
+     0.0,
+     1.25
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     1.75
+    ]
+   ]
+  },
+  {
+   "length": 4,
+   "steps": [
+    [
+     0.0,
+     3.75
+    ]
+   ]
+  },
+  {
+   "length": 0.75,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.25,
+     0.4375
+    ]
+   ]
+  },
+  {
+   "length": 0.75,
+   "steps": [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "length": 0.75,
+   "steps": [
+    [
+     0.0,
+     0.25
+    ],
+    [
+     0.5,
+     0.6875
+    ]
+   ]
+  },
+  {
+   "length": 0.75,
+   "steps": [
+    [
+     0.0,
+     0.0625
+    ],
+    [
+     0.25,
+     0.5625
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.4375
+    ],
+    [
+     0.5,
+     0.6875
+    ],
+    [
+     0.75,
+     0.9375
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.25,
+     0.4375
+    ],
+    [
+     0.5,
+     0.9375
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.25,
+     0.4375
+    ],
+    [
+     0.75,
+     0.9375
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.0625
+    ],
+    [
+     0.25,
+     0.625
+    ],
+    [
+     0.75,
+     0.8125
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.0625
+    ],
+    [
+     0.5,
+     0.9375
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.5,
+     0.6875
+    ],
+    [
+     0.75,
+     0.9375
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.0625
+    ],
+    [
+     0.25,
+     0.3125
+    ],
+    [
+     0.5,
+     0.875
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.16666666666666666
+    ],
+    [
+     0.3333333333333333,
+     0.4166666666666667
+    ],
+    [
+     0.5,
+     0.75
+    ],
+    [
+     0.8333333333333334,
+     0.9166666666666666
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.16666666666666666
+    ],
+    [
+     0.5,
+     0.75
+    ],
+    [
+     0.8333333333333334,
+     0.9166666666666666
+    ]
+   ]
+  },
+  {
+   "length": 1,
+   "steps": [
+    [
+     0.0,
+     0.08333333333333333
+    ],
+    [
+     0.3333333333333333,
+     0.375
+    ],
+    [
+     0.5,
+     0.75
+    ],
+    [
+     0.8333333333333334,
+     0.9583333333333334
+    ]
+   ]
+  },
+  {
+   "length": 1.25,
+   "steps": [
+    [
+     0.0,
+     0.4375
+    ],
+    [
+     0.5,
+     0.84375
+    ],
+    [
+     1.0,
+     1.0625
+    ]
+   ]
+  },
+  {
+   "length": 1.25,
+   "steps": [
+    [
+     0.0,
+     0.5
+    ],
+    [
+     0.75,
+     1.0
+    ]
+   ]
+  },
+  {
+   "length": 1.25,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.5,
+     0.6875
+    ],
+    [
+     1.0,
+     1.1875
+    ]
+   ]
+  },
+  {
+   "length": 1.5,
+   "steps": [
+    [
+     0.0,
+     0.4375
+    ],
+    [
+     0.5,
+     0.6875
+    ],
+    [
+     0.75,
+     0.9375
+    ],
+    [
+     1.0,
+     1.1875
+    ],
+    [
+     1.25,
+     1.4375
+    ]
+   ]
+  },
+  {
+   "length": 1.5,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.25,
+     0.4375
+    ],
+    [
+     0.5,
+     0.9375
+    ],
+    [
+     1.0,
+     1.4375
+    ]
+   ]
+  },
+  {
+   "length": 1.5,
+   "steps": [
+    [
+     0.0,
+     0.25
+    ],
+    [
+     0.75,
+     1.25
+    ]
+   ]
+  },
+  {
+   "length": 1.5,
+   "steps": [
+    [
+     0.0,
+     0.25
+    ],
+    [
+     0.3333333333333333,
+     0.4583333333333333
+    ],
+    [
+     0.8333333333333334,
+     0.9583333333333334
+    ],
+    [
+     1.0,
+     1.25
+    ],
+    [
+     1.3333333333333333,
+     1.4583333333333333
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.25,
+     0.4375
+    ],
+    [
+     0.75,
+     0.9375
+    ],
+    [
+     1.0,
+     1.1875
+    ],
+    [
+     1.5,
+     1.6875
+    ],
+    [
+     1.75,
+     1.9375
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.25,
+     0.4375
+    ],
+    [
+     0.5,
+     0.9375
+    ],
+    [
+     1.0,
+     1.0625
+    ],
+    [
+     1.25,
+     1.4375
+    ],
+    [
+     1.5,
+     1.6875
+    ],
+    [
+     1.75,
+     1.9375
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.4375
+    ],
+    [
+     0.5,
+     0.9375
+    ],
+    [
+     1.0,
+     1.0625
+    ],
+    [
+     1.25,
+     1.6875
+    ],
+    [
+     1.75,
+     1.9375
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.25
+    ],
+    [
+     0.75,
+     1.75
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.125
+    ],
+    [
+     0.75,
+     0.875
+    ],
+    [
+     1.5,
+     1.625
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.25,
+     0.4375
+    ],
+    [
+     0.5,
+     0.5625
+    ],
+    [
+     0.75,
+     1.0625
+    ],
+    [
+     1.25,
+     1.3125
+    ],
+    [
+     1.5,
+     1.8125
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.4375
+    ],
+    [
+     0.5,
+     0.5625
+    ],
+    [
+     0.75,
+     1.1875
+    ],
+    [
+     1.25,
+     1.6875
+    ],
+    [
+     1.75,
+     1.8125
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.0625
+    ],
+    [
+     0.25,
+     0.5625
+    ],
+    [
+     0.75,
+     1.0625
+    ],
+    [
+     1.25,
+     1.3125
+    ],
+    [
+     1.5,
+     1.8125
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.0625
+    ],
+    [
+     0.5,
+     0.875
+    ],
+    [
+     1.0,
+     1.0625
+    ],
+    [
+     1.25,
+     1.625
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.0625
+    ],
+    [
+     0.5,
+     0.5625
+    ],
+    [
+     0.75,
+     1.125
+    ],
+    [
+     1.25,
+     1.3125
+    ],
+    [
+     1.5,
+     1.875
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.625
+    ],
+    [
+     0.75,
+     1.0
+    ],
+    [
+     1.5,
+     1.5625
+    ],
+    [
+     1.75,
+     1.8125
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.25
+    ],
+    [
+     0.3333333333333333,
+     0.4583333333333333
+    ],
+    [
+     0.5,
+     0.5833333333333334
+    ],
+    [
+     0.8333333333333334,
+     1.0833333333333333
+    ],
+    [
+     1.3333333333333333,
+     1.375
+    ],
+    [
+     1.5,
+     1.875
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.08333333333333333
+    ],
+    [
+     0.3333333333333333,
+     0.375
+    ],
+    [
+     0.5,
+     0.75
+    ],
+    [
+     0.8333333333333334,
+     1.25
+    ],
+    [
+     1.3333333333333333,
+     1.375
+    ],
+    [
+     1.5,
+     1.75
+    ]
+   ]
+  },
+  {
+   "length": 2,
+   "steps": [
+    [
+     0.0,
+     0.5
+    ],
+    [
+     0.8333333333333334,
+     1.3333333333333333
+    ],
+    [
+     1.5,
+     1.8333333333333333
+    ]
+   ]
+  },
+  {
+   "length": 4,
+   "steps": [
+    [
+     0.0,
+     0.75
+    ],
+    [
+     1.0,
+     1.75
+    ],
+    [
+     2.0,
+     2.5
+    ],
+    [
+     2.75,
+     3.0625
+    ],
+    [
+     3.25,
+     3.5625
+    ],
+    [
+     3.75,
+     3.875
+    ]
+   ]
+  },
+  {
+   "length": 4,
+   "steps": [
+    [
+     0.0,
+     0.5
+    ],
+    [
+     0.75,
+     1.25
+    ],
+    [
+     1.5,
+     2.0
+    ],
+    [
+     2.25,
+     2.75
+    ],
+    [
+     3.0,
+     3.4375
+    ],
+    [
+     3.5,
+     3.875
+    ]
+   ]
+  },
+  {
+   "length": 4,
+   "steps": [
+    [
+     0.0,
+     0.5625
+    ],
+    [
+     1.0,
+     1.5
+    ],
+    [
+     1.75,
+     2.25
+    ],
+    [
+     2.5,
+     3.0
+    ],
+    [
+     3.25,
+     3.75
+    ]
+   ]
+  },
+  {
+   "length": 4,
+   "steps": [
+    [
+     0.0,
+     0.125
+    ],
+    [
+     0.5,
+     0.625
+    ],
+    [
+     1.25,
+     1.375
+    ],
+    [
+     2.0,
+     2.125
+    ],
+    [
+     2.75,
+     2.875
+    ],
+    [
+     3.5,
+     3.625
+    ]
+   ]
+  },
+  {
+   "length": 4,
+   "steps": [
+    [
+     0.0,
+     0.25
+    ],
+    [
+     0.5,
+     1.0
+    ],
+    [
+     1.25,
+     1.5
+    ],
+    [
+     1.75,
+     2.0
+    ],
+    [
+     2.25,
+     2.75
+    ],
+    [
+     3.0,
+     3.25
+    ],
+    [
+     3.5,
+     3.75
+    ]
+   ]
+  },
+  {
+   "length": 4,
+   "steps": [
+    [
+     0.0,
+     0.1875
+    ],
+    [
+     0.25,
+     0.375
+    ],
+    [
+     0.5,
+     0.625
+    ],
+    [
+     0.75,
+     0.875
+    ],
+    [
+     1.0,
+     1.1875
+    ],
+    [
+     1.5,
+     1.6875
+    ],
+    [
+     1.75,
+     1.9375
+    ],
+    [
+     2.25,
+     2.4375
+    ],
+    [
+     2.5,
+     2.6875
+    ],
+    [
+     3.0,
+     3.1875
+    ],
+    [
+     3.25,
+     3.375
+    ],
+    [
+     3.5,
+     3.6875
+    ]
+   ]
+  },
+  {
+   "length": 4,
+   "steps": [
+    [
+     0.0,
+     0.75
+    ],
+    [
+     1.0,
+     1.0625
+    ],
+    [
+     1.25,
+     1.5
+    ],
+    [
+     1.75,
+     2.0
+    ],
+    [
+     2.25,
+     2.6875
+    ],
+    [
+     3.0,
+     3.25
+    ],
+    [
+     3.5,
+     3.75
+    ]
+   ]
+  },
+  {
+   "length": 4,
+   "steps": [
+    [
+     0.0,
+     1.1875
+    ],
+    [
+     1.5,
+     1.625
+    ],
+    [
+     1.75,
+     1.875
+    ],
+    [
+     2.0,
+     2.125
+    ],
+    [
+     2.25,
+     2.375
+    ],
+    [
+     2.5,
+     2.625
+    ],
+    [
+     2.75,
+     3.125
+    ],
+    [
+     3.25,
+     3.375
+    ],
+    [
+     3.5,
+     3.875
+    ]
+   ]
+  }
+ ]
+}

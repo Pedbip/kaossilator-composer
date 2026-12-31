@@ -1,0 +1,16 @@
+{
+  "name": "pedbip-kaossilator",
+  "owner": {
+    "name": "Pedbip"
+  },
+  "plugins": [
+    {
+      "name": "kaossilator-composer",
+      "source": "./",
+      "description": "Compose Kaossilator scores, model XY gestures and render WAV, MP3 and MIDI with local Python."
+    }
+  ],
+  "metadata": {
+    "description": "Install the Kaossilator Composer skill for local synthesis and MIDI export."
+  }
+}
